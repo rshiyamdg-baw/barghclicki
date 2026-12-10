@@ -1,0 +1,24 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "barghclicki",
+  "main": "worker/index.ts",
+  "compatibility_date": "2026-09-01",
+  "assets": {
+    "directory": "./out",
+    "binding": "ASSETS",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page",
+    "run_worker_first": ["/admin", "/admin/*", "/client", "/client/*", "/api/*", "/media/*", "/fa/journal", "/fa/journal/*", "/en/journal", "/en/journal/*", "/fa/projects", "/fa/projects/*", "/en/projects", "/en/projects/*", "/robots.txt", "/sitemap.xml"]
+  },
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "barghino-content",
+    "database_id": "642a5a8b-2549-4ce6-a96a-86f59b079a79",
+    "migrations_dir": "migrations"
+  }],
+  "send_email": [{
+    "name": "CALLBACK_EMAIL",
+    "allowed_sender_addresses": ["callbacks@barghclick.ir"]
+  }],
+  "vars": { "SITE_ORIGIN": "https://barghclick.ir" }
+}

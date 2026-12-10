@@ -1,0 +1,1143 @@
+/* Control-board composition. Wires are a website navigation metaphor, not an installation diagram. */
+.showcase-shell {
+  position: relative;
+  --work: #f7db05;
+  --project: #f49a73;
+  --client: #73baff;
+  --journal: #c2a0f5;
+}
+.showcase-shell main::after {
+  content: none;
+}
+.showcase-shell > main {
+  z-index: auto;
+}
+.site-header .brand > span {
+  font-size: 19px;
+}
+.showcase-shell .site-header {
+  min-height: 64px;
+  padding-block: 8px;
+  gap: 24px;
+  position: relative;
+  z-index: 4;
+}
+.site-header .brand {
+  font-size: 19px;
+  gap: 9px;
+}
+.site-header .brand svg {
+  width: 18px;
+  height: 26px;
+}
+.site-header .main-navigation {
+  gap: 28px;
+}
+.site-header .main-navigation a {
+  min-height: 44px;
+  font-size: 13px;
+}
+.site-header .header-actions {
+  gap: 18px;
+}
+.site-header .header-actions > a {
+  font-size: 12px;
+}
+.distribution-section {
+  padding: 20px max(36px, var(--gutter)) 24px;
+  min-height: calc(100svh - 64px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.board-title {
+  position: relative;
+  z-index: 3;
+  margin: 0 auto 20px;
+  padding-inline: 24px;
+}
+.board-title h1 {
+  font-size: clamp(25px, 3.1vw, 44px);
+  margin: 0 0 6px;
+  line-height: 1.5;
+}
+.board-title > p:last-child {
+  font-size: 14px;
+  max-width: 600px;
+}
+.control-board {
+  position: relative;
+  width: min(100%, 860px);
+  padding: 0;
+  margin: 0 auto;
+}
+.control-enclosure {
+  position: relative;
+  padding: 36px 30px 26px;
+  border: 1px solid #616361;
+  border-radius: 12px;
+  background: linear-gradient(125deg, #323433, #1d1f20 40%, #282a2a);
+  box-shadow:
+    inset 0 1px 1px #9995,
+    inset 0 -2px 1px #0008,
+    0 25px 70px #0006;
+}
+.control-enclosure::before,
+.control-enclosure::after {
+  content: "";
+  position: absolute;
+  top: 12px;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #a0a19b 42%, #272a29 44% 56%, #a0a19b 58%);
+}
+.control-enclosure::before {
+  left: 12px;
+}
+.control-enclosure::after {
+  right: 12px;
+}
+.supply-gland {
+  position: absolute;
+  left: 18px;
+  top: -8px;
+  z-index: 3;
+  width: 28px;
+  height: 18px;
+  background: repeating-linear-gradient(0deg, #4f5150 0 2px, #171918 2px 4px);
+  border: 1px solid #757873;
+  border-radius: 3px;
+}
+.control-channels {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+.control-channel {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.copper-pad {
+  height: 19px;
+  width: 100%;
+  max-width: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #b27d56;
+  border-radius: 2px;
+  background: linear-gradient(#b27951, #e5b189 24%, #b78159 48%, #8d5536 84%, #d29c71);
+  box-shadow:
+    0 5px 0 #111,
+    0 6px 0 #59544c;
+}
+.bolt {
+  display: block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: linear-gradient(45deg, #999e9c 40%, #25292a 43% 56%, #b3b7ae 59%);
+  border: 2px solid #69706d;
+  box-shadow:
+    0 0 0 2px #161918,
+    1px 2px 2px #0008;
+  position: relative;
+  z-index: 3;
+  flex-shrink: 0;
+}
+.channel-switch {
+  background: none;
+  border: 0;
+  padding: 0;
+  margin-top: 32px;
+  min-width: 44px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: #ecece6;
+  gap: 12px;
+  position: relative;
+  z-index: 3;
+  cursor: pointer;
+  border-radius: 5px;
+}
+.switch-hardware {
+  width: 62px;
+  height: 112px;
+  border: 1px solid #c7c8be;
+  background: linear-gradient(100deg, #a4a7a1, #e2e3d9 30%, #c3c5bd 70%, #8d938c);
+  box-shadow:
+    5px 7px 9px #0008,
+    inset 2px 0 #fff6;
+  border-radius: 4px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.switch-hardware .input-lug,
+.switch-hardware .output-lug {
+  position: absolute;
+  left: calc(50% - 6px);
+}
+.input-lug {
+  top: 7px;
+}
+.output-lug {
+  bottom: 7px;
+}
+.switch-rocker {
+  position: relative;
+  height: 63px;
+  width: 42px;
+  border-radius: 4px;
+  background: #151819;
+  border: 2px solid #777e76;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 3px 0;
+  align-items: center;
+  box-shadow: inset 1px 2px 4px #000;
+}
+.switch-rocker b {
+  color: #d6d7cc;
+  font:
+    9px "Geist Variable",
+    sans-serif;
+}
+.switch-rocker i {
+  position: absolute;
+  left: 3px;
+  right: 3px;
+  top: 29px;
+  height: 25px;
+  border-radius: 3px;
+  background: repeating-linear-gradient(0deg, #535958 0 2px, #353b3b 2px 4px);
+  box-shadow:
+    inset 0 1px #a8afa7,
+    0 4px 4px #000;
+  transition:
+    transform 0.25s ease,
+    background 0.25s ease;
+}
+.control-channel[data-on="true"] .switch-rocker i {
+  transform: translateY(-25px);
+  background: repeating-linear-gradient(0deg, transparent 0 2px, #0003 2px 4px), var(--circuit);
+  box-shadow:
+    inset 0 1px #fff8,
+    0 3px 5px #000a,
+    0 0 18px color-mix(in srgb, var(--circuit), transparent 80%);
+}
+.channel-switch strong {
+  font-size: 16px;
+  font-weight: 550;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+.channel-state {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #a7aeac;
+}
+.channel-state i {
+  width: 4px;
+  height: 4px;
+  background: #666d6b;
+  border-radius: 50%;
+}
+.control-channel[data-on="true"] .channel-state {
+  color: var(--circuit);
+}
+.control-channel[data-on="true"] .channel-state i {
+  background: var(--circuit);
+  box-shadow: 0 0 7px var(--circuit);
+}
+.channel-link {
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  width: 44px;
+  position: relative;
+  z-index: 3;
+  color: #b2b7b5;
+}
+.channel-link:hover {
+  color: var(--circuit);
+}
+.channel-switch:focus-visible,
+.channel-link:focus-visible {
+  outline: 2px solid var(--circuit);
+  outline-offset: 5px;
+}
+.return-bars {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+  margin-top: 44px;
+}
+.return-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 14px;
+  width: 160px;
+  height: 12px;
+  background: linear-gradient(#9e6644, #d2a57c 35%, #965d3d);
+  border: 1px solid #bf8b64;
+  position: relative;
+}
+.return-bar small {
+  font:
+    9px "Geist Variable",
+    sans-serif;
+  position: absolute;
+  bottom: 19px;
+  left: 0;
+  color: #a5afad;
+}
+.return-bar.neutral::after {
+  content: "";
+  width: 8px;
+  height: 12px;
+  background: #328bed;
+}
+.return-bar.protective::after {
+  content: "";
+  width: 8px;
+  height: 12px;
+  background: linear-gradient(90deg, #edda36 50%, #3f9c66 50%);
+}
+.board-instruction {
+  font-size: 12px;
+  text-align: center;
+  color: #a8aeab;
+  margin: 15px 0 0;
+  position: relative;
+  z-index: 3;
+}
+.board-controls {
+  margin: 12px auto 0;
+  width: min(100%, 860px);
+}
+.board-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.board-controls .current-readout {
+  display: none;
+}
+.board-controls .scroll-marker {
+  writing-mode: horizontal-tb;
+  position: static;
+}
+.board-controls .scroll-marker {
+  transform: none;
+  margin: 0;
+  min-block-size: 44px;
+}
+.board-controls .scroll-marker {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 10px;
+}
+.board-controls .scroll-marker span {
+  height: auto;
+}
+.board-controls .motion-toggle {
+  font-size: 11px;
+}
+
+.circuit-wiring {
+  position: absolute;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 2;
+  overflow: hidden;
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.circuit-wiring path {
+  vector-effect: non-scaling-stroke;
+}
+.supply-jacket {
+  stroke: #080909;
+  stroke-width: 24px;
+}
+.supply-sheen {
+  stroke: #3e4240;
+  stroke-width: 14px;
+}
+.wire-sleeve {
+  stroke: #0b0d0d;
+  stroke-width: 7px;
+}
+.wire-insulation {
+  stroke: currentColor;
+  stroke-width: 3.5px;
+  opacity: 0.4;
+}
+.wire-live {
+  stroke: currentColor;
+  stroke-width: 3px;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  opacity: 0;
+  transition:
+    stroke-dashoffset 1.4s ease,
+    opacity 0.25s;
+}
+[data-on="true"] > .wire-live {
+  stroke-dashoffset: 0;
+  opacity: 1;
+  filter: drop-shadow(0 0 3px currentColor);
+}
+.wire-highlight {
+  stroke: #fff;
+  stroke-width: 0.65px;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+[data-on="true"] > .wire-highlight {
+  opacity: 0.5;
+}
+.neutral-conductor {
+  stroke: #368dda;
+  stroke-width: 3.5px;
+}
+.earth-conductor {
+  stroke: #d7c94d;
+  stroke-width: 3.5px;
+}
+.earth-stripes {
+  stroke: #398966;
+  stroke-width: 3.5px;
+  stroke-dasharray: 8 16;
+}
+.circuit-wiring[data-paused="true"] path {
+  transition: none !important;
+}
+
+#work {
+  --circuit: var(--work);
+}
+#project {
+  --circuit: var(--project);
+}
+#client {
+  --circuit: var(--client);
+}
+#journal {
+  --circuit: var(--journal);
+}
+#work,
+#project,
+#client,
+#journal {
+  position: relative;
+  scroll-margin-top: 30px;
+}
+.section-terminal {
+  position: absolute;
+  top: 64px;
+  inset-inline-start: 38px;
+  width: 18px;
+  height: 30px;
+  border: 1px solid #656a66;
+  background: linear-gradient(90deg, #484b48, #979c91, #383e3a);
+  border-radius: 3px;
+  z-index: 3;
+  display: grid;
+  place-items: center;
+}
+.section-terminal i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #252a27;
+  box-shadow: 0 0 0 2px #777f74;
+  transition:
+    background 0.25s,
+    box-shadow 0.25s;
+}
+.section-terminal[data-on="true"] i {
+  background: currentColor;
+  box-shadow: 0 0 10px currentColor;
+}
+.section-heading .chapter-index,
+.project-intro .chapter-index,
+.connected-section .chapter-index {
+  color: var(--circuit);
+}
+.work-section {
+  padding-top: 100px;
+}
+.work-section .brands-section {
+  padding-inline: 0;
+  padding-bottom: 0;
+}
+.project-section {
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 7%;
+  padding: 100px max(56px, var(--gutter));
+  align-items: start;
+}
+.project-intro {
+  position: sticky;
+  top: 60px;
+}
+.project-intro h2 {
+  font-size: clamp(30px, 3.5vw, 48px);
+  max-width: 460px;
+  margin-top: 18px;
+}
+.project-intro > p {
+  max-width: 370px;
+  margin-top: 18px;
+}
+.brief-expectations {
+  list-style: none;
+  padding: 0;
+  margin: 32px 0 0;
+  counter-reset: brief;
+  display: grid;
+  gap: 22px;
+  color: #b5bab7;
+  font-size: 13px;
+}
+.brief-expectations li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  counter-increment: brief;
+}
+.brief-expectations li::before {
+  content: counter(brief, decimal-leading-zero);
+  color: var(--project);
+  font:
+    10px "Geist Variable",
+    sans-serif;
+  border: 1px solid #765140;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+}
+.guided-brief {
+  padding: 28px;
+  background: #1b1e1ff5;
+  border: 1px solid #545350;
+  border-top: 2px solid var(--project);
+  border-radius: 8px;
+  box-shadow: 0 20px 50px #0003;
+}
+.brief-progress {
+  gap: 12px;
+  margin-bottom: 28px;
+  padding-bottom: 22px;
+  border-bottom: 1px solid #373c3c;
+}
+.brief-progress button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  position: relative;
+  color: #8a9390;
+}
+.brief-progress button,
+.brief-progress button[aria-current] {
+  background: transparent;
+  border: 0;
+}
+.brief-progress::before {
+  content: none;
+}
+.brief-progress button > span {
+  width: 28px;
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border: 1px solid #69706a;
+  border-radius: 50%;
+  background: #252a29;
+  font-size: 10px;
+  box-shadow: none;
+}
+.brief-progress button small {
+  font: 11px inherit;
+  white-space: nowrap;
+}
+.brief-progress button i,
+.brief-contact-step {
+  display: none;
+}
+.brief-progress button[aria-current="step"],
+.brief-progress button[data-connected="true"] {
+  color: var(--project);
+}
+.brief-progress button[aria-current="step"] > span,
+.brief-progress button[data-connected="true"] > span {
+  background: #f49a7314;
+  border-color: var(--project);
+}
+.guided-brief h3 {
+  font-size: clamp(22px, 2.1vw, 28px);
+  margin-top: 12px;
+  line-height: 1.6;
+}
+.brief-question > p {
+  margin-bottom: 22px;
+}
+.brief-choice {
+  min-height: 84px;
+  padding: 17px;
+  gap: 14px;
+  background: #222627;
+  border: 1px solid #414849;
+  border-radius: 5px;
+}
+.brief-choice strong {
+  font-size: 15px;
+}
+.brief-choice small {
+  font-size: 12px;
+  color: #b0b8b5;
+}
+.choice-index {
+  display: none;
+}
+.brief-choice[data-selected="true"] {
+  border-color: var(--project);
+  background: #f49a730c;
+}
+.brief-choice[data-selected="true"] .choice-check {
+  color: var(--project);
+}
+.brief-choice:focus-within {
+  outline-color: var(--project);
+}
+.guided-brief .solid-button {
+  background: var(--project);
+  border-color: var(--project);
+  color: #211910;
+  border-radius: 4px;
+}
+.brief-actions {
+  gap: 16px;
+  margin-top: 24px;
+  align-items: center;
+}
+.brief-contact-form {
+  gap: 20px;
+}
+.brief-contact-form input,
+.brief-contact-form textarea {
+  background: #171a1b;
+  border-color: #5b6260;
+  border-radius: 4px;
+  font-size: 16px;
+}
+.brief-contact-form label {
+  color: #d5d8d4;
+}
+.brief-summary {
+  gap: 6px;
+}
+.brief-summary > span {
+  padding: 5px 8px;
+  border-color: #484f4c;
+  border-radius: 3px;
+}
+.brief-route {
+  margin: 0;
+  padding: 14px 16px;
+  background: #242828;
+  border: 1px solid #4b504a;
+  border-radius: 4px;
+}
+.brief-route summary {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  cursor: pointer;
+  font-size: 13px;
+  min-height: 32px;
+  align-items: center;
+  color: #e4c2ae;
+}
+.brief-route summary span {
+  color: var(--project);
+}
+.brief-route[open] summary {
+  margin-bottom: 18px;
+}
+.brief-route a {
+  color: var(--project);
+}
+.connected-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10%;
+  align-items: center;
+  padding: 100px max(56px, var(--gutter));
+}
+.connected-section h2 {
+  font-size: clamp(30px, 3.5vw, 48px);
+  font-weight: 500;
+  line-height: 1.55;
+  margin: 18px 0;
+  letter-spacing: -0.03em;
+}
+.connected-section p {
+  font-size: 15px;
+  color: #a9b3af;
+  line-height: 1.9;
+  max-width: 420px;
+}
+.section-action {
+  display: inline-flex;
+  gap: 35px;
+  align-items: center;
+  min-height: 48px;
+  border-bottom: 1px solid var(--circuit);
+  margin-top: 22px;
+  color: var(--circuit);
+  font-size: 14px;
+}
+.client-access-card {
+  padding: 36px;
+  border: 1px solid #4c6274;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #21303aee, #191d20ee);
+}
+.access-symbol {
+  color: var(--client);
+  font-size: 52px;
+  line-height: 1;
+}
+.client-access-card h3 {
+  font-size: 21px;
+  font-weight: 500;
+  margin: 24px 0 12px;
+}
+.client-access-card p {
+  font-size: 13px;
+}
+.stage-track {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 30px;
+  font-size: 11px;
+  color: #adcbe7;
+}
+.stage-track i {
+  flex: 1;
+  height: 1px;
+  background: #617d93;
+}
+.journal-cover {
+  display: flex;
+  flex-direction: column;
+  padding: 30px;
+  gap: 32px;
+  background: #25222cef;
+  border: 1px solid #635971;
+  border-radius: 8px;
+}
+.journal-cover > span {
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  color: #b9a4d0;
+  display: flex;
+  justify-content: space-between;
+}
+.journal-cover strong {
+  font-size: 24px;
+  font-weight: 500;
+}
+.journal-traces {
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  overflow: hidden;
+}
+.journal-traces i {
+  width: 22%;
+  border: 1px solid #ab8ac9;
+  border-block: none;
+  transform: skew(-28deg);
+  background: linear-gradient(180deg, transparent, #b490d41c);
+}
+.site-footer {
+  position: relative;
+  padding-block: 32px;
+  padding-inline: 25px;
+}
+.site-footer .earth-terminal {
+  inset-inline-start: 0;
+  top: 35px;
+  width: 30px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  font-size: 0;
+  z-index: 3;
+}
+.site-footer .earth-terminal::after {
+  content: "⏚";
+  font-size: 21px;
+  color: #ded360;
+}
+.shop-soon {
+  font-size: 11px;
+  color: #9ca49f;
+}
+
+@media (min-width: 1600px) {
+  .distribution-section {
+    max-height: 920px;
+    min-height: 800px;
+  }
+}
+@media (max-width: 900px) {
+  .site-header .main-navigation {
+    gap: 16px;
+  }
+  .site-header .header-actions > a:not(.locale-switch) {
+    display: none;
+  }
+  .section-terminal {
+    inset-inline-start: 33px;
+  }
+  .project-section {
+    gap: 32px;
+    grid-template-columns: 1fr;
+  }
+  .project-intro {
+    position: static;
+  }
+  .project-intro > p {
+    max-width: 520px;
+  }
+  .brief-expectations {
+    display: none;
+  }
+  .connected-section {
+    gap: 32px;
+  }
+  .control-channels {
+    gap: 16px;
+  }
+}
+@media (max-width: 650px) {
+  .showcase-shell .site-header {
+    min-height: 54px;
+    height: 54px;
+    flex-wrap: nowrap;
+    padding: 4px 20px;
+    gap: 10px;
+  }
+  .site-header .brand {
+    font-size: 15px;
+    flex-shrink: 0;
+  }
+  .site-header .brand > span {
+    font-size: 15px;
+  }
+  .showcase-shell .site-header {
+    margin-inline: 0;
+  }
+  .site-header .brand svg {
+    width: 13px;
+    height: 21px;
+  }
+  .site-header .main-navigation {
+    order: initial;
+    width: auto;
+    flex: 1;
+    justify-content: center;
+    gap: 12px;
+    border: none;
+    padding: 0;
+  }
+  .site-header .main-navigation a {
+    font-size: 11px;
+    padding: 0;
+  }
+  .site-header .main-navigation a:first-child {
+    display: none;
+  }
+  .site-header .header-actions {
+    gap: 0;
+  }
+  .site-header .locale-switch {
+    font-size: 10px;
+  }
+  .distribution-section {
+    padding: 14px 32px 18px;
+    min-height: calc(100svh - 54px);
+    justify-content: center;
+  }
+  .board-title {
+    padding: 0 0 0 18px;
+    margin-bottom: 20px;
+  }
+  .board-title h1 {
+    font-size: clamp(20px, 5.5vw, 27px);
+    line-height: 1.6;
+    margin-bottom: 6px;
+  }
+  .board-title > p:last-child {
+    font-size: 11px;
+    line-height: 1.8;
+    max-width: 310px;
+  }
+  .control-enclosure {
+    padding: 30px 12px 18px;
+    border-radius: 8px;
+  }
+  .control-channels {
+    gap: 10px;
+  }
+  .copper-pad {
+    height: 15px;
+  }
+  .copper-pad .bolt {
+    width: 10px;
+    height: 10px;
+  }
+  .channel-switch {
+    margin-top: 28px;
+    gap: 9px;
+  }
+  .switch-hardware {
+    width: 41px;
+    height: 92px;
+  }
+  .switch-hardware .bolt {
+    width: 10px;
+    height: 10px;
+    left: calc(50% - 5px);
+  }
+  .switch-rocker {
+    width: 30px;
+    height: 54px;
+  }
+  .switch-rocker i {
+    left: 2px;
+    right: 2px;
+    height: 21px;
+    top: 25px;
+  }
+  .control-channel[data-on="true"] .switch-rocker i {
+    transform: translateY(-22px);
+  }
+  .channel-switch strong {
+    font-size: 12px;
+    white-space: normal;
+    min-height: 36px;
+    display: grid;
+    place-items: center;
+  }
+  .channel-state {
+    font-size: 9px;
+    gap: 4px;
+  }
+  .channel-link {
+    min-height: 36px;
+  }
+  .return-bars {
+    margin-top: 40px;
+    gap: 55px;
+  }
+  .return-bar {
+    width: 80px;
+    gap: 9px;
+    height: 9px;
+  }
+  .return-bar .bolt {
+    width: 8px;
+    height: 8px;
+    border-width: 1px;
+  }
+  .return-bar .bolt:nth-of-type(2) {
+    display: none;
+  }
+  .return-bar::after {
+    height: 9px !important;
+    width: 6px !important;
+  }
+  .board-instruction {
+    font-size: 10px;
+    margin-top: 12px;
+  }
+  .board-controls {
+    margin-top: 4px;
+    gap: 8px;
+  }
+  .board-controls .scroll-marker {
+    display: none;
+  }
+  .board-controls .motion-toggle {
+    font-size: 10px;
+  }
+  .wire-sleeve {
+    stroke-width: 5px;
+  }
+  .wire-insulation,
+  .wire-live,
+  .earth-conductor,
+  .earth-stripes,
+  .neutral-conductor {
+    stroke-width: 2px;
+  }
+  .wire-highlight {
+    stroke-width: 0.4px;
+  }
+  .supply-jacket {
+    stroke-width: 17px;
+  }
+  .supply-sheen {
+    stroke-width: 9px;
+  }
+  .supply-gland {
+    width: 23px;
+    left: 9px;
+  }
+  .work-section {
+    padding: 72px 42px 20px;
+  }
+  .work-section .section-heading {
+    padding-inline: 0;
+  }
+  .section-terminal {
+    inset-inline-start: 33px;
+    top: 25px;
+    width: 14px;
+    height: 24px;
+  }
+  .project-section,
+  .connected-section {
+    padding: 72px 42px 28px;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+  }
+  .project-intro h2,
+  .connected-section h2 {
+    font-size: 29px;
+  }
+  .project-intro > p,
+  .connected-section p {
+    font-size: 13px;
+  }
+  .guided-brief {
+    padding: 20px 16px;
+    margin-inline: -5px;
+  }
+  .brief-progress {
+    gap: 12px;
+    padding-bottom: 16px;
+    margin-bottom: 18px;
+  }
+  .brief-progress button small {
+    font-size: 10px;
+  }
+  .brief-progress button > span {
+    width: 25px;
+    height: 25px;
+  }
+  .guided-brief h3 {
+    font-size: 22px;
+  }
+  .brief-choice {
+    padding: 14px 12px;
+    min-height: 86px;
+    gap: 9px;
+  }
+  .brief-choice strong {
+    font-size: 14px;
+  }
+  .brief-choice small {
+    font-size: 11px;
+  }
+  .brief-question > p {
+    font-size: 12px;
+  }
+  .brief-actions {
+    gap: 12px;
+  }
+  .guided-brief .solid-button {
+    font-size: 12px;
+    padding: 12px;
+    gap: 12px;
+  }
+  .brief-contact-form .field-pair {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .client-access-card,
+  .journal-cover {
+    padding: 24px;
+  }
+  .client-access-card h3 {
+    font-size: 18px;
+  }
+  .site-footer {
+    margin-inline: 38px;
+    padding-inline: 20px;
+  }
+  .site-footer .earth-terminal {
+    inset-inline-start: -5px;
+  }
+}
+@media (max-width: 360px) {
+  .distribution-section {
+    padding-inline: 26px;
+    padding-block: 8px;
+  }
+  .board-title {
+    margin-bottom: 12px;
+  }
+  .board-title > p:last-child {
+    font-size: 10px;
+  }
+  .control-channels {
+    gap: 7px;
+  }
+  .channel-switch strong {
+    font-size: 12px;
+  }
+  .control-enclosure {
+    padding-inline: 9px;
+  }
+  .board-controls .scroll-marker {
+    display: none;
+  }
+  .project-section,
+  .connected-section {
+    padding-inline: 36px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .circuit-wiring path,
+  .switch-rocker i,
+  .section-terminal i {
+    transition: none;
+  }
+}

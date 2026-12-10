@@ -1,0 +1,17 @@
+# Electrical room revision
+
+Generated with the built-in image-generation tool, using the supplied cabinet photos as subject references. A conceptual space, not a completed client project or an installation drawing.
+
+Saved assets: public/scenes/electrical-room.webp and public/scenes/electrical-room-small.webp. Kitchen edit: public/scenes/kitchen-lit.webp and public/scenes/kitchen-lit-small.webp. Original project plates are retained.
+
+## Kitchen edit prompt
+
+Edit the supplied kitchen photograph only. Keep the camera, room geometry, pendants, cabinetry, island, chairs, book position, all objects, existing light and photorealistic material detail exactly the same. Add one restrained warm concealed plinth LED under the island, casting a believable narrow warm wash onto the floor at its base. This is the fourth independently controllable source, alongside the left pendant, right pendant, and back under-cabinet worktop lighting. All four light groups currently on. Do not brighten the entire room. No neon outlines, no additional furniture, no people, no text or UI. Preserve the original widescreen framing and the journal centered on the counter. Professional architectural night photography.
+
+## Final prompt
+
+Use case: photorealistic-natural.
+Asset type: premium electrical engineering website, full-scene photographic background, widescreen 16:9.
+Reference images: the supplied electrical cabinet pictures are SUBJECT REFERENCES for actual DIN-rail breakers, contactors, terminal strips and managed cables. Do not reproduce the worker or worksite conditions.
+Primary request: an exceptional professional architectural photograph inside a finished luxury building's electrical switchgear and smart-control room at night. This is an ELECTRICAL room, not a plumbing or boiler room. Camera faces the main wall nearly straight on. A broad recessed graphite electrical cabinet occupies the middle third, approximately x=.35 to .65 and y=.24 to .76. Its doors are already neatly open against the sides, revealing realistically small rows of DIN-rail circuit breakers, contactors and smart modules, clean terminal strips, and disciplined wiring inside slotted trunking. The assembly must feel expertly installed, plausible and precise, with no oversized individual switches and no tangled exposed cable. Flanking charcoal honed stone walls, overhead cable trays and neat electrical conduits establish a real maintained building service room. Only minor ancillary pipework at the distant side, never dominating the composition.
+FOUR distinct artificial lighting groups, all currently ON: (1) two discreet overhead linear fixtures at top center, (2) a warm narrow vertical wall-wash recess on the LEFT side around x=.23,y=.48, (3) neutral practical cabinet interior lighting illuminating the CENTRAL switchgear around x=.5,y=.48, (4) a low concealed plinth light below the cabinet and along the floor around x=.5,y=.83. Each source has its own localized natural spill and reflection, allowing later software dimming. No daylight. Dark quiet upper corners for small UI labels. Understated graphite, charcoal, brushed steel, warm off-white lighting. Real crisp material detail, natural architecture photography, tasteful low-key exposure. No people, no large logos, no readable titles, no added graphics, no floating switch, no website UI, no neon circuit decorations, no CGI or illustration. A central crop must retain the cabinet and all core interaction.

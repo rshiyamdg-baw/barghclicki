@@ -1,0 +1,243 @@
+.client-shell {
+  max-width: 1120px;
+  margin-inline: auto;
+  padding-inline: clamp(20px, 5vw, 70px);
+}
+.client-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-height: 92px;
+  border-bottom: 1px solid var(--line);
+  gap: 16px;
+}
+.client-header > a {
+  font:
+    600 23px "Geist Variable",
+    sans-serif;
+  letter-spacing: -0.06em;
+}
+.client-header > a span {
+  color: var(--accent);
+}
+.client-header > div {
+  display: flex;
+  gap: 15px;
+}
+.client-header button {
+  min-height: 44px;
+  background: none;
+  border: 0;
+  font-size: 13px;
+}
+.client-main {
+  min-height: calc(100svh - 200px);
+  padding-block: 48px;
+}
+.client-main h1 {
+  font-size: clamp(28px, 4vw, 46px);
+  font-weight: 500;
+}
+.client-login {
+  max-width: 530px;
+  padding: 30px;
+  border: 1px solid #666a4455;
+  background: linear-gradient(140deg, #292c22, #1b2018);
+  border-radius: 8px;
+}
+.portal-terminal {
+  font:
+    10px "Geist Variable",
+    sans-serif;
+  letter-spacing: 0.15em;
+  color: var(--accent);
+  border-bottom: 5px solid #83693e;
+  padding-bottom: 20px;
+}
+.client-login p {
+  font-size: 15px;
+  line-height: 2;
+  color: #bdc1ae;
+}
+.client-login label {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  font-size: 14px;
+  margin-block: 28px;
+}
+.client-login input {
+  min-height: 52px;
+  background: #151a12;
+  color: var(--ink);
+  border: 1px solid #727f54;
+  border-radius: 2px;
+  padding-inline: 14px;
+  width: 100%;
+}
+.client-login > a {
+  display: block;
+  font-size: 12px;
+  color: var(--quiet);
+  margin-top: 24px;
+  line-height: 1.9;
+}
+.client-error {
+  color: #ffb89b;
+  padding: 16px;
+  border: 1px solid #8e5f4940;
+  line-height: 1.9;
+}
+.client-welcome {
+  color: var(--quiet);
+  font-size: 16px;
+}
+.client-project {
+  margin-block: 36px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: clamp(20px, 4vw, 38px);
+  background: #20231b90;
+}
+.client-project-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.client-project-heading p {
+  margin: 0;
+  font-size: 13px;
+  color: var(--quiet);
+}
+.client-project-heading h2 {
+  font-size: clamp(21px, 3vw, 30px);
+  font-weight: 500;
+  margin-block: 12px;
+}
+.client-project-heading > span {
+  color: var(--accent);
+  font:
+    25px "Geist Variable",
+    sans-serif;
+  text-align: center;
+  flex-shrink: 0;
+}
+.client-project-heading small {
+  display: block;
+  color: var(--quiet);
+  font: 10px inherit;
+  margin-top: 10px;
+}
+.client-project-summary {
+  font-size: 14px;
+  line-height: 2;
+  white-space: pre-wrap;
+  color: #c2c6b8;
+}
+.client-stage-meter {
+  height: 4px;
+  background: #737a4540;
+  margin-block: 30px;
+  border-radius: 2px;
+}
+.client-stage-meter i {
+  display: block;
+  height: 4px;
+  background: var(--accent);
+}
+.client-stages {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.client-stages li {
+  display: flex;
+  gap: 22px;
+  position: relative;
+  padding-block: 12px 26px;
+}
+.client-stages li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  inset-inline-start: 15px;
+  top: 45px;
+  bottom: -12px;
+  width: 1px;
+  background: #697452;
+}
+.stage-terminal {
+  width: 31px;
+  height: 31px;
+  border: 1px solid #65734f;
+  background: #293321;
+  color: #c7cead;
+  text-align: center;
+  padding-block: 5px;
+  flex-shrink: 0;
+  font-size: 13px;
+  border-radius: 2px;
+}
+.client-stages [data-state="done"] .stage-terminal {
+  color: #232b16;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.client-stages [data-state="active"] .stage-terminal {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+.client-stages small {
+  color: var(--quiet);
+  font-size: 10px;
+}
+.client-stages [data-state="active"] small {
+  color: var(--accent);
+}
+.client-stages h3 {
+  font-size: 17px;
+  font-weight: 500;
+  margin-block: 8px;
+}
+.client-stages p {
+  font-size: 14px;
+  line-height: 2;
+  color: #bdc3ab;
+  white-space: pre-wrap;
+  margin: 0;
+}
+.client-update {
+  font-size: 11px;
+  color: var(--quiet);
+  line-height: 2;
+  border-top: 1px solid var(--line);
+  padding-top: 20px;
+  margin-bottom: 0;
+}
+.client-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--line);
+  padding-block: 28px;
+  color: var(--quiet);
+  font-size: 12px;
+}
+@media (max-width: 480px) {
+  .client-login {
+    padding: 23px 18px;
+  }
+  .client-project-heading {
+    align-items: start;
+  }
+  .client-project-heading > span {
+    font-size: 20px;
+  }
+  .client-main {
+    padding-block: 32px;
+  }
+  .client-project-heading small {
+    max-width: 70px;
+    font-size: 9px;
+  }
+}

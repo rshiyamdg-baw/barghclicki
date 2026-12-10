@@ -1,0 +1,436 @@
+/* Straight routing, shared phase rail and bidirectional section controls. */
+.showcase-shell {
+  --project: #ff6257;
+}
+.control-enclosure {
+  border-radius: 6px;
+  padding-top: 50px;
+}
+.supply-gland {
+  left: auto;
+  inset-inline-end: 14px;
+  width: 22px;
+  height: 22px;
+  top: -10px;
+  border-radius: 2px;
+  background: repeating-linear-gradient(0deg, #505652 0 2px, #202522 2px 4px);
+}
+.phase-bus {
+  position: absolute;
+  top: 50px;
+  left: 25px;
+  right: 25px;
+  height: 19px;
+  border: 1px solid #b98764;
+  background: linear-gradient(#70412b, #e4b28b 22%, #b78057 55%, #98613d 80%, #d3a077);
+  box-shadow:
+    0 5px 0 #101413,
+    0 6px 0 #59615a;
+}
+.phase-bus > span {
+  position: absolute;
+  top: -23px;
+  inset-inline-start: 0;
+  font-size: 10px;
+  color: #f58d81;
+}
+.copper-pad {
+  background: transparent;
+  box-shadow: none;
+  border: 0;
+  width: 100%;
+  max-width: none;
+}
+.copper-pad .bolt::before {
+  content: "";
+  position: absolute;
+  inset: -6px;
+  border: 1px solid #48392e;
+  border-radius: 50%;
+  z-index: -1;
+}
+.routing-anchor {
+  position: absolute;
+  left: 50%;
+  bottom: 81px;
+  height: 0;
+  width: 0;
+}
+.return-bars {
+  gap: 70px;
+  margin-top: 50px;
+}
+.return-bar {
+  width: 32%;
+}
+.return-bar small {
+  font-family: inherit;
+  font-size: 10px;
+}
+.circuit-wiring {
+  stroke-linecap: butt;
+  stroke-linejoin: miter;
+}
+.supply-jacket {
+  stroke: #101413;
+  stroke-width: 15px;
+}
+.supply-sheen {
+  stroke: #414845;
+  stroke-width: 9px;
+}
+.supply-core {
+  stroke: #1b221e;
+  stroke-width: 5px;
+}
+.cable-clip {
+  fill: #6b746c;
+  stroke: #202721;
+  stroke-width: 1px;
+}
+.route-duct {
+  stroke: #343c37;
+  stroke-opacity: 0.42;
+  stroke-width: 32px;
+}
+.wire-sleeve {
+  stroke-width: 5px;
+}
+.wire-insulation {
+  stroke-width: 2.5px;
+  opacity: 0.5;
+}
+.wire-live {
+  stroke-width: 2.5px;
+}
+.wire-highlight {
+  stroke-width: 0.4px;
+}
+.phase-conductor {
+  stroke: #f54f48;
+  stroke-width: 3px;
+}
+.neutral-conductor,
+.earth-conductor,
+.earth-stripes {
+  stroke-width: 2.5px;
+}
+.section-circuit-control {
+  position: absolute;
+  inset-inline: 0;
+  top: 28px;
+  height: 44px;
+  z-index: 3;
+}
+.section-circuit-control .section-terminal {
+  top: 8px;
+}
+.section-power {
+  position: absolute;
+  inset-inline-start: max(72px, var(--gutter));
+  border: 0;
+  background: #1b201ed9;
+  color: #b4bcb6;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 12px;
+  transition:
+    background 0.2s,
+    color 0.2s,
+    box-shadow 0.2s;
+}
+.section-power small {
+  color: #8c9991;
+  font-size: 10px;
+  margin-inline-start: 8px;
+}
+.section-power-rocker {
+  display: block;
+  width: 29px;
+  height: 16px;
+  background: #363e38;
+  border: 1px solid #7c8a7d;
+  padding: 2px;
+  border-radius: 2px;
+}
+.section-power-rocker i {
+  display: block;
+  width: 9px;
+  height: 10px;
+  background: #bdc4b8;
+  transition:
+    transform 0.25s,
+    background 0.25s;
+}
+.section-circuit-control[data-on="true"] .section-power {
+  color: var(--circuit);
+  background: color-mix(in srgb, var(--circuit) 8%, #181d1a);
+}
+.section-circuit-control[data-on="true"] .section-power-rocker i {
+  transform: translateX(12px);
+  background: var(--circuit);
+}
+[dir="rtl"] .section-circuit-control[data-on="true"] .section-power-rocker i {
+  transform: translateX(-12px);
+}
+.section-power:hover,
+.section-power:focus-visible {
+  background: #303a33;
+  color: #fff;
+  box-shadow: 0 0 0 1px var(--circuit);
+}
+.channel-switch:hover .switch-hardware {
+  box-shadow:
+    0 0 0 2px var(--circuit),
+    5px 7px 9px #0008;
+}
+.switch-hardware {
+  transition: box-shadow 0.2s;
+}
+#work,
+#project,
+#client,
+#journal {
+  border-block-start: 1px solid #3d4541;
+  transition:
+    background 0.4s,
+    border-color 0.4s;
+}
+#work:has(.section-circuit-control[data-on="true"]),
+#project:has(.section-circuit-control[data-on="true"]),
+#client:has(.section-circuit-control[data-on="true"]),
+#journal:has(.section-circuit-control[data-on="true"]) {
+  background: linear-gradient(
+    110deg,
+    color-mix(in srgb, var(--circuit) 7%, transparent),
+    transparent 65%
+  );
+  border-block-start-color: var(--circuit);
+}
+.section-heading h2,
+.project-intro h2,
+.connected-section h2 {
+  transition: color 0.4s;
+}
+section:has(> .section-circuit-control[data-on="true"]) h2 {
+  color: color-mix(in srgb, var(--circuit) 35%, #fff);
+}
+.guided-brief,
+.client-access-card,
+.journal-cover {
+  transition:
+    background 0.4s,
+    border-color 0.4s,
+    box-shadow 0.4s,
+    transform 0.25s;
+}
+#project:not(:has(.section-circuit-control[data-on="true"])) .guided-brief {
+  border-top-color: #737c75;
+}
+#project:has(.section-circuit-control[data-on="true"]) .guided-brief {
+  border-color: var(--circuit);
+  box-shadow: 0 0 35px #ff625713;
+}
+#client:not(:has(.section-circuit-control[data-on="true"])) .client-access-card {
+  background: #202624ed;
+  border-color: #515d55;
+}
+#journal:not(:has(.section-circuit-control[data-on="true"])) .journal-cover {
+  background: #252727ed;
+  border-color: #565b58;
+}
+#client:has(.section-circuit-control[data-on="true"]) .client-access-card,
+#journal:has(.section-circuit-control[data-on="true"]) .journal-cover {
+  border-color: var(--circuit);
+  box-shadow: 0 0 40px color-mix(in srgb, var(--circuit) 8%, transparent);
+}
+.journal-cover:hover,
+.journal-cover:focus-visible {
+  transform: translateY(-4px);
+  border-color: var(--circuit);
+}
+.brief-choice:hover {
+  border-color: #b3bbb3;
+  background: #2c3330;
+}
+.section-action:hover {
+  background: #ffffff0c;
+}
+.brands-section {
+  position: relative;
+  padding: 90px max(56px, var(--gutter)) 75px;
+}
+[lang="fa"] .equipment-wordmark strong {
+  font-family: "Vazirmatn Variable", sans-serif;
+  letter-spacing: 0;
+  font-style: normal;
+}
+[lang="fa"] .brand > span,
+[lang="fa"] .footer-brand {
+  font-family: "Vazirmatn Variable", sans-serif;
+  letter-spacing: 0;
+}
+[lang="fa"] .chapter-index,
+[lang="fa"] .journal-cover > span,
+[lang="fa"] .commissioning-intro > span {
+  font-family: "Vazirmatn Variable", sans-serif;
+  letter-spacing: 0;
+}
+.site-footer {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 28px 36px;
+  padding: 40px 24px 34px;
+  margin-inline: max(38px, var(--gutter));
+  background: linear-gradient(#293025bd, #171c18);
+  border-top: 1px solid #657052;
+}
+.footer-grounding {
+  grid-column: 1 / -1;
+  display: grid;
+  gap: 24px;
+}
+.ground-caption {
+  color: #b9c3a5;
+  font-size: 12px;
+}
+.footer-earth-bar {
+  position: relative;
+  height: 15px;
+  background: linear-gradient(#8a5939, #d8b187 35%, #9d754b 75%, #bd9063);
+  border: 1px solid #caa67a;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-inline: 18px;
+  box-shadow:
+    0 7px #10180d,
+    0 8px #485240;
+  margin-bottom: 22px;
+}
+.ground-symbol {
+  position: absolute;
+  left: 50%;
+  top: 8px;
+  transform: translateX(-50%);
+  color: #c4cf74;
+  font-size: 36px;
+  line-height: 1.2;
+  background: #20271d;
+  padding: 0 10px;
+  border-top: 4px solid #d5c93c;
+}
+.footer-brand {
+  font-size: 26px;
+}
+.site-footer > span {
+  font-size: 12px;
+}
+.site-footer > small {
+  grid-column: 1 / -1;
+  color: #9ba58d;
+}
+@media (max-width: 650px) {
+  .control-enclosure {
+    padding-top: 42px;
+  }
+  .phase-bus {
+    top: 42px;
+    height: 15px;
+    left: 17px;
+    right: 17px;
+  }
+  .phase-bus > span {
+    top: -22px;
+    font-size: 9px;
+  }
+  .supply-gland {
+    left: auto;
+    inset-inline-end: 8px;
+    width: 18px;
+    height: 20px;
+  }
+  .supply-jacket {
+    stroke-width: 11px;
+  }
+  .supply-sheen {
+    stroke-width: 7px;
+  }
+  .supply-core {
+    stroke-width: 3px;
+  }
+  .return-bars {
+    margin-top: 48px;
+    gap: 35px;
+  }
+  .return-bar {
+    width: 40%;
+  }
+  .routing-anchor {
+    bottom: 71px;
+  }
+  .phase-conductor,
+  .wire-live,
+  .wire-insulation,
+  .neutral-conductor,
+  .earth-conductor,
+  .earth-stripes {
+    stroke-width: 2px;
+  }
+  .wire-sleeve {
+    stroke-width: 4px;
+  }
+  .section-circuit-control {
+    top: 18px;
+  }
+  .section-power {
+    inset-inline-start: 58px;
+    font-size: 11px;
+    gap: 8px;
+    padding: 6px 9px;
+  }
+  .section-power small {
+    font-size: 9px;
+    margin-inline-start: 0;
+  }
+  .section-circuit-control .section-terminal {
+    top: 10px;
+  }
+  .brands-section {
+    padding: 68px 42px 52px;
+  }
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding-inline: 16px;
+  }
+  .site-header .brand > span {
+    font-size: 17px;
+  }
+  .site-header .locale-switch {
+    font-size: 10px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .section-power,
+  .section-power-rocker i,
+  .switch-hardware,
+  #work,
+  #project,
+  #client,
+  #journal,
+  .guided-brief,
+  .client-access-card,
+  .journal-cover {
+    transition: none;
+  }
+}
+html:has(.circuit-wiring[data-paused="true"])
+  :is(.section-power-rocker i, .guided-brief, .client-access-card, .journal-cover) {
+  transition: none;
+}

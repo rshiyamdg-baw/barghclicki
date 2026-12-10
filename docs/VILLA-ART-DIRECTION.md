@@ -1,0 +1,27 @@
+# Villa arrival and interior plates
+
+Generated using the built-in image-generation tool. These are clearly labeled concept spaces, not client projects. Originals are preserved in the Codex generated_images directory; project WebP and mobile derivatives are saved in public/scenes/.
+
+## villa-arrival
+
+Assets: public/scenes/villa-arrival.webp and public/scenes/villa-arrival-small.webp.
+
+Photorealistic architectural editorial photograph of an exceptional LARGE contemporary luxury villa at night, entire residence and landscaped arrival visible, generous wide establishing shot, 16:9. Elegant three-storey composition of pale limestone, charcoal bronze, deep cantilevered planes, large recessed glazing, restrained expensive architecture on a spacious private estate. View from across the arrival garden, slightly low three-quarter perspective, building centered x=.25 to .8, roof around y=.22, garden foreground y=.65 to 1. Quiet deep blue-black night sky, no sunset or daylight. Four clearly SEPARATED artificial lighting groups: facade grazing lights on stone planes on upper LEFT building around x=.4 y=.4; landscaped garden trees and grasses at far LEFT and RIGHT around y=.77; a recessed arrival portal at center-right x=.65 y=.62 with soft entrance downlights; warm interior glow through glazing on RIGHT upper floor x=.7 y=.4. All currently illuminated for later software light isolation. Distinct physical fixtures with localized spill, believable occlusion and reflection, never neon outlines. Keep background ambient low and architecture readable. Dry honed paving, sculptural planting, secluded hillside, no pool in this shot. Entire villa reads as one coherent premium engineering project, not a generic mansion. Ample calm dark sky and shadow space for minimal white website copy. No people, cars, logos, writing, watermarks or UI. Photographic reality, precise materials and construction, no game render. Central composition must remain recognizable in a narrower crop.
+
+## lounge-villa
+
+Assets: public/scenes/lounge-villa.webp and public/scenes/lounge-villa-small.webp.
+
+A single photorealistic 16:9 architectural photograph inside a large contemporary luxury villa at night. Frontal editorial composition, pale warm limestone media wall with a large completely black thin-frame TV centered at x=.31 to .70 and y=.20 to .55, reserve blank screen for composited interactive portfolio. Quiet contemporary furniture, charcoal low sofa foreground, sculptural dark timber console under television, real understated expensive architecture. FOUR visually separated sources: warm recessed ceiling cove at top y=.08, one wall-grazing recess at far left x=.16,y=.4, two small console display downlights x=.35 and .65,y=.62, and concealed plinth light below console y=.76. All on with LOCAL spill and no overlapping bright light everywhere; stone planes and furniture naturally occlude each group. No daylight, neutral warm light, muted charcoal and cream, professionally photographed exceptional material fidelity. Avoid any pipes, electrical panel, exposed cable, CG look, people, text, brands, UI or watermarks. Keep dark calm upper corners for UI. Camera almost perfectly frontal, TV rectangular with minimal perspective. Belongs to a modern estate, not a hotel.
+
+## study-villa
+
+Assets: public/scenes/study-villa.webp and public/scenes/study-villa-small.webp.
+
+One 16:9 photorealistic architectural photograph, sophisticated large luxury villa private project studio at night. Almost frontal view. A beautiful floating warm oak desk at middle height y=.55, restrained limestone wall behind, a small black tablet on stand at exact center x=.5 y=.475 for later click interaction. Low upholstered chair in foreground. Four geographically distinct light sources all on with localized spill and believable occlusion: concealed ceiling slot at x=.5 y=.08, illuminated recessed shelves on RIGHT around x=.8,y=.29, thin practical desk light strip at x=.5,y=.52, and vertical warm wall graze LEFT x=.16,y=.4. Minimal professional designer workspace, premium real tactile stone and timber with nuanced editorial architectural photography. No daylight. Keep calm shadow areas near upper corners for website copy. No clutter, people, writing, logos, CG look or UI. Tablet screen blank. Whole desk centered and usable in a central mobile framing.
+
+## kitchen-villa
+
+Assets: public/scenes/kitchen-villa.webp and public/scenes/kitchen-villa-small.webp.
+
+One photorealistic widescreen 16:9 architectural editorial photograph of an exceptional contemporary luxury villa kitchen at night. Front-facing camera. Calm pale travertine island, bronze graphite oak cabinetry, three restrained dark stools foreground. Plain charcoal journal exactly centered on island at x=.5,y=.615 for a later interactive target. FOUR clearly separate lighting sources, all on: one elegant warm pendant LEFT at x=.34,y=.26; matching pendant RIGHT at x=.66,y=.26; localized continuous under-cabinet worktop light on rear wall at x=.5,y=.46; soft concealed island PLINTH illumination below y=.9 spilling only onto floor. Architectural shadow/occlusion ensures plinth never lights countertop; pendants illuminate island without making cabinetry globally bright. No ceiling cove or extra bright sources. Artificial night light only, dark restrained upper corners for interface. Real expensive architecture and material detail, architectural photography, not game render. No text, branding, people, clutter, UI or watermarks. Preserve centered scene for narrow mobile view.

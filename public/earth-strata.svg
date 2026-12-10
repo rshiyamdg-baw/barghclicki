@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="220" viewBox="0 0 1400 220" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="soil" x2="0" y2="1"><stop stop-color="#373329"/><stop offset=".35" stop-color="#28251e"/><stop offset=".7" stop-color="#151613"/><stop offset="1" stop-color="#000"/></linearGradient>
+    <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".4 .7" numOctaves="3" seed="23" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".27"/></feComponentTransfer></filter>
+    <linearGradient id="fade" x2="0" y2="1"><stop stop-color="white"/><stop offset=".55" stop-color="#bdbdbd"/><stop offset="1" stop-color="black"/></linearGradient>
+    <mask id="depth"><rect width="1400" height="220" fill="url(#fade)"/></mask>
+  </defs>
+  <path d="M0 12 70 16 120 8 195 14 240 10 320 18 390 11 455 15 520 9 590 17 660 12 740 20 815 13 890 17 960 9 1040 16 1110 11 1190 19 1280 12 1350 16 1400 10V220H0Z" fill="url(#soil)"/>
+  <g mask="url(#depth)"><rect y="18" width="1400" height="202" filter="url(#grain)" opacity=".55"/>
+    <g fill="#81745b" opacity=".28"><ellipse cx="85" cy="48" rx="8" ry="3"/><ellipse cx="224" cy="71" rx="12" ry="4"/><ellipse cx="370" cy="40" rx="5" ry="2"/><ellipse cx="487" cy="83" rx="8" ry="3"/><ellipse cx="611" cy="51" rx="11" ry="3"/><ellipse cx="779" cy="67" rx="6" ry="2"/><ellipse cx="932" cy="38" rx="8" ry="3"/><ellipse cx="1080" cy="82" rx="14" ry="4"/><ellipse cx="1234" cy="50" rx="8" ry="2"/><ellipse cx="1350" cy="91" rx="9" ry="3"/></g>
+    <path d="M0 65 160 72 320 60 510 78 700 67 880 75 1100 62 1400 80" fill="none" stroke="#837253" stroke-width="2" opacity=".08"/>
+  </g>
+</svg>
